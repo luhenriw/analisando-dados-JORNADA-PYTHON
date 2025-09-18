@@ -1,0 +1,3 @@
+Execute o script em um ambiente com:
+```bash
+pip install pandas plotly
